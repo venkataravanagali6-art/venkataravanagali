@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <rect width="800" height="450" fill="#09090E"/>
+  <circle cx="180" cy="110" r="220" fill="#3B82F6" fill-opacity="0.16"/>
+  <circle cx="650" cy="360" r="240" fill="#8B5CF6" fill-opacity="0.16"/>
+  <!-- Window Frame -->
+  <rect x="52" y="42" width="696" height="366" rx="18" fill="#101018" stroke="#FFFFFF" stroke-opacity="0.12"/>
+  <line x1="52" y1="88" x2="748" y2="88" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <circle cx="82" cy="65" r="5" fill="#F43F5E"/>
+  <circle cx="100" cy="65" r="5" fill="#FBBF24"/>
+  <circle cx="118" cy="65" r="5" fill="#10B981"/>
+  <text x="148" y="69" fill="#A1A1AA" font-family="monospace" font-size="13">agentic-insight-copilot — pipeline.py</text>
+  <!-- Left Sidebar -->
+  <rect x="74" y="110" width="190" height="274" rx="12" fill="#FFFFFF" fill-opacity="0.03" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <rect x="92" y="132" width="110" height="12" rx="6" fill="#3B82F6" fill-opacity="0.6"/>
+  <rect x="92" y="160" width="150" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.15"/>
+  <rect x="92" y="184" width="132" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.1"/>
+  <rect x="92" y="208" width="144" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.1"/>
+  <rect x="92" y="252" width="154" height="110" rx="10" fill="#3B82F6" fill-opacity="0.08" stroke="#3B82F6" stroke-opacity="0.3"/>
+  <text x="108" y="284" fill="#93C5FD" font-family="monospace" font-size="12">EDA DIAGNOSTICS</text>
+  <text x="108" y="314" fill="#FFFFFF" font-family="sans-serif" font-weight="700" font-size="22">99.4% Clean</text>
+  <text x="108" y="340" fill="#A1A1AA" font-family="monospace" font-size="11">0 duplicates left</text>
+  <!-- Main Area -->
+  <rect x="284" y="110" width="442" height="160" rx="12" fill="#FFFFFF" fill-opacity="0.03" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <path d="M310 240 C 370 220, 410 155, 475 170 C 540 185, 580 125, 695 140" stroke="url(#g1)" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="475" cy="170" r="6" fill="#3B82F6"/>
+  <circle cx="695" cy="140" r="6" fill="#22D3EE"/>
+  <!-- Prompt Box -->
+  <rect x="284" y="290" width="442" height="94" rx="12" fill="#171724" stroke="#8B5CF6" stroke-opacity="0.35"/>
+  <text x="306" y="324" fill="#C4B5FD" font-family="monospace" font-size="12">AI SUMMARY AGENT</text>
+  <rect x="306" y="342" width="360" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.22"/>
+  <rect x="306" y="360" width="280" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.12"/>
+  <defs>
+    <linearGradient id="g1" x1="310" y1="240" x2="695" y2="140" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+</svg>
